@@ -6,6 +6,9 @@ The Xyna Process Monitor allows to monitor running and finished [Xyna Orders](ht
 The Xyna Process Monitor is part of the [Xyna Modeller](https://github.com/GIP-SmartMercial/xyna-modeller) repository and integrated into it as a submodule.
 
 ### Code Explanation
+| Folder | Explanation |
+| ------------- | ------------- |
+| [live-reporting-details](https://github.com/GIP-SmartMercial/xyna-process-monitor/tree/main/live-reporting-details)| | 
 
 ### Further Information
 * [Xyna Process Monitor](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Process-Monitor)
