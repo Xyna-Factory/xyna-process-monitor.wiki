@@ -8,7 +8,15 @@ The Xyna Process Monitor is part of the [Xyna Modeller](https://github.com/GIP-S
 ### Code Explanation
 | Folder | Explanation |
 | ------------- | ------------- |
-| [live-reporting-details](https://github.com/GIP-SmartMercial/xyna-process-monitor/tree/main/live-reporting-details)| | 
+| live-reporting-details | | 
+| live-reporting | |
+| locale | |
+| mi-monitor | |
+| orderdetails | |
+| orderoverview | |
+| resources | |
+| shared | |
+| xo | |        
 
 ### Further Information
 * [Xyna Process Monitor](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Process-Monitor)
